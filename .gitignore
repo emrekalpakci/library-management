@@ -1,0 +1,11 @@
+# Derlenmiş çıktı
+library
+*.o
+*.exe
+
+# CMake build klasörü
+build/
+
+# Çalışma sırasında oluşan veri dosyaları
+data/books.txt
+data/members.txt
